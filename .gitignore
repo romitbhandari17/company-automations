@@ -39,3 +39,17 @@ candidates-resume/
 *.tmp
 *.xml
 .env
+
+# Node
+node_modules/
+frontend/dist/
+
+# SQLite (local dev DB)
+*.db
+backend/interview_platform.db
+
+*.csv
+
+*.numbers
+
+*.json
